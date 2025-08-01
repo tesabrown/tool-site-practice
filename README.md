@@ -1,2 +1,2 @@
-# tool-site-practice
-A fan-made Tool band website for practice.
+# wsp-website-practice
+Practice webpage for the band Widespread Panic.
